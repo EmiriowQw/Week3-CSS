@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 7 — Form Layout</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="brand">
+      <p class="eyebrow">Intermediate</p>
+      <h1>Exercise 7: Form Layout</h1>
+      <p class="lede">Label alignment, field spacing, and accessible inputs.</p>
+    </div>
+    <nav aria-label="Secondary">
+      <ul class="nav-links">
+        <li><a href="../index.html#intermediate">Home</a></li>
+        <li><a href="ex6.html">Prev</a></li>
+        <li><a href="ex8.html">Next</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article class="panel stack">
+      <header>
+        <h2>What this shows</h2>
+        <p>Grid-based form layout with labeled controls and helper text.</p>
+      </header>
+      <form class="form-grid" aria-label="Contact form example">
+        <div>
+          <label for="name">Full name</label>
+          <input id="name" type="text" placeholder="Jane Doe" name="name">
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" name="email">
+        </div>
+        <div>
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>Question</option>
+            <option>Feedback</option>
+            <option>Support</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Share details..."></textarea>
+        </div>
+        <div class="inline">
+          <button class="btn primary" type="submit">Submit</button>
+          <button class="btn" type="reset">Reset</button>
+        </div>
+      </form>
+      <footer>
+        <p class="pill">Styles: form grid, labels, spacing</p>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Return to <a href="../index.html#intermediate">Intermediate exercises</a>.</p>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 2 — Color & Contrast</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="brand">
+      <p class="eyebrow">Beginner</p>
+      <h1>Exercise 2: Color &amp; Contrast</h1>
+      <p class="lede">Demonstrates balanced color palette and accessible focus styles.</p>
+    </div>
+    <nav aria-label="Secondary">
+      <ul class="nav-links">
+        <li><a href="../index.html#beginner">Home</a></li>
+        <li><a href="ex1.html">Prev</a></li>
+        <li><a href="ex3.html">Next</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article class="panel stack">
+      <header>
+        <h2>What this shows</h2>
+        <p>Readable contrast, button states, and focus-visible outlines.</p>
+      </header>
+      <section class="stack">
+        <div class="button-row">
+          <button class="btn primary" type="button">Primary action</button>
+          <button class="btn" type="button">Secondary</button>
+          <button class="btn" type="button" disabled aria-disabled="true">Disabled</button>
+        </div>
+        <p>Try tabbing to see the focus outline. Colors maintain a contrast ratio suitable for most text sizes.</p>
+      </section>
+      <footer>
+        <p class="pill">Styles: buttons, hover/focus, contrast</p>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Return to <a href="../index.html#beginner">Beginner exercises</a>.</p>
+  </footer>
+</body>
+</html>
+

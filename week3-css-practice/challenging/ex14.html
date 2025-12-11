@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 14 — Media Queries</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="brand">
+      <p class="eyebrow">Challenging</p>
+      <h1>Exercise 14: Media Queries</h1>
+      <p class="lede">Shows layout adjustments at max-width: 720px.</p>
+    </div>
+    <nav aria-label="Secondary">
+      <ul class="nav-links">
+        <li><a href="../index.html#challenging">Home</a></li>
+        <li><a href="ex13.html">Prev</a></li>
+        <li><a href="ex15.html">Next</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article class="panel stack">
+      <header>
+        <h2>What this shows</h2>
+        <p>Cards shift from inline to stacked on narrow screens.</p>
+      </header>
+      <section class="inline" aria-label="Responsive cards">
+        <div class="panel mini-card">
+          <h3>Desktop</h3>
+          <p>Inline layout with comfortable horizontal spacing.</p>
+        </div>
+        <div class="panel mini-card">
+          <h3>Tablet</h3>
+          <p>Wraps gracefully as space decreases.</p>
+        </div>
+        <div class="panel mini-card">
+          <h3>Mobile</h3>
+          <p>Stacks vertically for readability.</p>
+        </div>
+      </section>
+      <footer>
+        <p class="pill">Styles: media query behavior</p>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Return to <a href="../index.html#challenging">Challenging exercises</a>.</p>
+  </footer>
+</body>
+</html>
+

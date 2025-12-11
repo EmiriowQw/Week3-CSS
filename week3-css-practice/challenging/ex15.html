@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 15 — Accessible Timeline</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="brand">
+      <p class="eyebrow">Challenging</p>
+      <h1>Exercise 15: Accessible Timeline</h1>
+      <p class="lede">Vertical timeline using semantic list and custom markers.</p>
+    </div>
+    <nav aria-label="Secondary">
+      <ul class="nav-links">
+        <li><a href="../index.html#challenging">Home</a></li>
+        <li><a href="ex14.html">Prev</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article class="panel stack">
+      <header>
+        <h2>What this shows</h2>
+        <p>Ordered list as a timeline with CSS markers and accessible text.</p>
+      </header>
+      <section class="timeline" aria-label="Project timeline">
+        <div class="timeline-item">
+          <h3>Kickoff</h3>
+          <p>Define scope, goals, and success criteria with stakeholders.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Design</h3>
+          <p>Create wireframes, choose palette, and set typography scale.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Build</h3>
+          <p>Implement layouts with semantic HTML, CSS Grid, and Flexbox.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Launch</h3>
+          <p>QA for accessibility, responsiveness, and performance.</p>
+        </div>
+      </section>
+      <footer>
+        <p class="pill">Styles: timeline markers, spacing, headings</p>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Return to <a href="../index.html#challenging">Challenging exercises</a>.</p>
+  </footer>
+</body>
+</html>
+

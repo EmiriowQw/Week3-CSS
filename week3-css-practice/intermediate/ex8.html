@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 8 — Flexbox Navigation</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="brand">
+      <p class="eyebrow">Intermediate</p>
+      <h1>Exercise 8: Flexbox Navigation</h1>
+      <p class="lede">Horizontal nav that wraps on narrow screens.</p>
+    </div>
+    <nav aria-label="Secondary">
+      <ul class="nav-links">
+        <li><a href="../index.html#intermediate">Home</a></li>
+        <li><a href="ex7.html">Prev</a></li>
+        <li><a href="ex9.html">Next</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article class="panel stack">
+      <header>
+        <h2>What this shows</h2>
+        <p>Flex container for nav pills, demonstrating wrapping and spacing.</p>
+      </header>
+      <nav class="flex-nav" aria-label="Demo navigation">
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <p>Resize the viewport to see items wrap without breaking alignment.</p>
+      <footer>
+        <p class="pill">Styles: flexbox gap, wrap, nav spacing</p>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Return to <a href="../index.html#intermediate">Intermediate exercises</a>.</p>
+  </footer>
+</body>
+</html>
+
